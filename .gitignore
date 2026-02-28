@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.ipynb_checkpoints
+.DS_Store
+
+# Virtual environments
+.venv
+.env
+
+#Data
+*.xlsx
+*.csv
+*.dbf
+*.prj
+*.sbn
+*.sbx
+*.shp
+*.shp.xml
+*.shx
+*.xml
+*.cpg
